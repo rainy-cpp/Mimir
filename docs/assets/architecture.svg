@@ -1,0 +1,286 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 1052" width="1400" height="1052" role="img" aria-label="Mimir Full-Stack System Architecture">
+
+  <defs>
+    <filter id="cardShadow" x="-4%" y="-4%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0F172A" flood-opacity="0.06"/>
+    </filter>
+    <linearGradient id="headerGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1E3A8A"/>
+      <stop offset="50%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#0D9488"/>
+    </linearGradient>
+    <marker id="arrBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#2563EB"/>
+    </marker>
+    <marker id="arrAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#D97706"/>
+    </marker>
+    <marker id="arrPurple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#7C3AED"/>
+    </marker>
+    <marker id="arrRose" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#E11D48"/>
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#0D9488"/>
+    </marker>
+    <marker id="arrSky" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#0284C7"/>
+    </marker>
+    <marker id="arrOrange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#EA580C"/>
+    </marker>
+    <marker id="arrPink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#DB2777"/>
+    </marker>
+    <style>
+      .sans { font-family: 'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif; }
+      .mono { font-family: 'Cascadia Code', 'JetBrains Mono', 'Consolas', monospace; }
+    </style>
+  </defs>
+
+  <rect x="4" y="4" width="1392" height="1044" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="24" y="20" width="1352" height="62" rx="12" fill="url(#headerGrad)"/>
+  <rect x="40" y="34" width="68" height="24" rx="6" fill="#FFFFFF" fill-opacity="0.18"/>
+  <text x="74" y="51" text-anchor="middle" class="sans" font-size="12" font-weight="700" fill="#FFFFFF" letter-spacing="0.8">FIG. 1</text>
+  <text x="122" y="49" class="sans" font-size="20" font-weight="700" fill="#FFFFFF">Mimir Full-Stack System Architecture</text>
+  <text x="122" y="70" class="sans" font-size="12.5" font-weight="500" fill="#DBEAFE">Local-First Desktop IELTS Study Studio  |  Vue 3 + TypeScript  ⇄  Tauri 2 IPC  ⇄  Rust Core &amp; On-Device AI</text>
+  <rect x="24" y="98" width="1352" height="224" rx="14" fill="#EFF6FF" stroke="#3B82F6" stroke-width="1.6"/>
+  <rect x="40" y="110" width="170" height="24" rx="6" fill="#2563EB"/>
+  <text x="125" y="126" text-anchor="middle" class="sans" font-size="11.5" font-weight="700" fill="#FFFFFF" letter-spacing="0.6">LAYER 1 · FRONTEND</text>
+  <text x="224" y="126" class="sans" font-size="13.5" font-weight="700" fill="#1E3A8A">Presentation &amp; Reactive Application Layer  (Vue 3.5 · TypeScript · Pinia · WebView2)</text>
+  <rect x="40" y="144" width="692" height="164" rx="10" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1.2" filter="url(#cardShadow)"/>
+  <text x="54" y="166" class="sans" font-size="12.5" font-weight="700" fill="#1D4ED8">Learning Workspace Modules</text>
+  <rect x="54" y="178" width="158" height="54" rx="8" fill="#EFF6FF" stroke="#60A5FA" stroke-width="1.1"/>
+  <text x="133.0" y="200" text-anchor="middle" class="sans" font-size="11.5" font-weight="700" fill="#1E40AF">Listening &amp; Dictation</text>
+  <text x="133.0" y="218" text-anchor="middle" class="sans" font-size="10" font-weight="500" fill="#475569">Cloze · Shadowing · Waveform</text>
+  <rect x="222" y="178" width="158" height="54" rx="8" fill="#ECFEFF" stroke="#22D3EE" stroke-width="1.1"/>
+  <text x="301.0" y="200" text-anchor="middle" class="sans" font-size="11.5" font-weight="700" fill="#155E75">Reading &amp; Question Bank</text>
+  <text x="301.0" y="218" text-anchor="middle" class="sans" font-size="10" font-weight="500" fill="#475569">Selection Lookup · Drills</text>
+  <rect x="390" y="178" width="158" height="54" rx="8" fill="#EEF2FF" stroke="#818CF8" stroke-width="1.1"/>
+  <text x="469.0" y="200" text-anchor="middle" class="sans" font-size="11.5" font-weight="700" fill="#3730A3">Writing Studio</text>
+  <text x="469.0" y="218" text-anchor="middle" class="sans" font-size="10" font-weight="500" fill="#475569">Guided · Free Essay · GEC</text>
+  <rect x="558" y="178" width="158" height="54" rx="8" fill="#F0FDF4" stroke="#4ADE80" stroke-width="1.1"/>
+  <text x="637.0" y="200" text-anchor="middle" class="sans" font-size="11.5" font-weight="700" fill="#166534">Speaking &amp; Part 2 Timer</text>
+  <text x="637.0" y="218" text-anchor="middle" class="sans" font-size="10" font-weight="500" fill="#475569">Cue Cards · Recording</text>
+  <rect x="54" y="242" width="158" height="54" rx="8" fill="#FEF3C7" stroke="#FBBF24" stroke-width="1.1"/>
+  <text x="133.0" y="264" text-anchor="middle" class="sans" font-size="11.5" font-weight="700" fill="#92400E">Vocabulary &amp; Dictionary</text>
+  <text x="133.0" y="282" text-anchor="middle" class="sans" font-size="10" font-weight="500" fill="#475569">Offline Lookup · Chapters</text>
+  <rect x="222" y="242" width="158" height="54" rx="8" fill="#F3E8FF" stroke="#C084FC" stroke-width="1.1"/>
+  <text x="301.0" y="264" text-anchor="middle" class="sans" font-size="11.5" font-weight="700" fill="#6B21A8">FSRS Spaced Review</text>
+  <text x="301.0" y="282" text-anchor="middle" class="sans" font-size="10" font-weight="500" fill="#475569">Dual-Track Scheduling</text>
+  <rect x="390" y="242" width="158" height="54" rx="8" fill="#FFE4E6" stroke="#FB7185" stroke-width="1.1"/>
+  <text x="469.0" y="264" text-anchor="middle" class="sans" font-size="11.5" font-weight="700" fill="#9F1239">Paraphrase Vault</text>
+  <text x="469.0" y="282" text-anchor="middle" class="sans" font-size="10" font-weight="500" fill="#475569">Reading-to-Writing Links</text>
+  <rect x="558" y="242" width="158" height="54" rx="8" fill="#F0FDFA" stroke="#2DD4BF" stroke-width="1.1"/>
+  <text x="637.0" y="264" text-anchor="middle" class="sans" font-size="11.5" font-weight="700" fill="#115E59">AI Coach &amp; Study Plan</text>
+  <text x="637.0" y="282" text-anchor="middle" class="sans" font-size="10" font-weight="500" fill="#475569">Diagnostics · Heatmaps</text>
+  <rect x="748" y="144" width="282" height="164" rx="10" fill="#FFFFFF" stroke="#67E8F9" stroke-width="1.2" filter="url(#cardShadow)"/>
+  <text x="762" y="166" class="sans" font-size="12.5" font-weight="700" fill="#0E7490">Application Shell &amp; UX</text>
+  <rect x="760" y="178" width="258" height="24" rx="6" fill="#ECFEFF" stroke="#A5F3FC" stroke-width="1"/>
+  <text x="770" y="194" class="sans" font-size="11" font-weight="600" fill="#155E75">First-Launch Onboarding Wizard</text>
+  <rect x="760" y="208" width="258" height="24" rx="6" fill="#ECFEFF" stroke="#A5F3FC" stroke-width="1"/>
+  <text x="770" y="224" class="sans" font-size="11" font-weight="600" fill="#155E75">Command Palette &amp; Shortcuts</text>
+  <rect x="760" y="238" width="258" height="24" rx="6" fill="#ECFEFF" stroke="#A5F3FC" stroke-width="1"/>
+  <text x="770" y="254" class="sans" font-size="11" font-weight="600" fill="#155E75">Lazy-Loaded Async Routes</text>
+  <rect x="760" y="268" width="258" height="24" rx="6" fill="#ECFEFF" stroke="#A5F3FC" stroke-width="1"/>
+  <text x="770" y="284" class="sans" font-size="11" font-weight="600" fill="#155E75">Settings &amp; Data Import Guide</text>
+  <rect x="1046" y="144" width="314" height="164" rx="10" fill="#FFFFFF" stroke="#818CF8" stroke-width="1.2" filter="url(#cardShadow)"/>
+  <text x="1060" y="166" class="sans" font-size="12.5" font-weight="700" fill="#4338CA">State &amp; Typed Client Layer</text>
+  <rect x="1058" y="178" width="290" height="24" rx="6" fill="#EEF2FF" stroke="#C7D2FE" stroke-width="1"/>
+  <text x="1068" y="194" class="sans" font-size="11" font-weight="700" fill="#3730A3">Pinia Domain Stores</text>
+  <rect x="1058" y="208" width="290" height="24" rx="6" fill="#EEF2FF" stroke="#C7D2FE" stroke-width="1"/>
+  <text x="1068" y="224" class="sans" font-size="11" font-weight="700" fill="#3730A3">Composables (useAudioClip · useTheme)</text>
+  <rect x="1058" y="238" width="290" height="24" rx="6" fill="#EEF2FF" stroke="#C7D2FE" stroke-width="1"/>
+  <text x="1068" y="254" class="sans" font-size="11" font-weight="700" fill="#3730A3">Offline Writing Diagnostics</text>
+  <rect x="1058" y="268" width="290" height="24" rx="6" fill="#4F46E5" stroke="#4338CA" stroke-width="1"/>
+  <text x="1068" y="284" class="sans" font-size="11" font-weight="700" fill="#FFFFFF">Typed IPC Gateway (src/api/*.ts)</text>
+  <line x1="386" y1="324" x2="386" y2="353" stroke="#2563EB" stroke-width="2.2" marker-start="url(#arrBlue)" marker-end="url(#arrBlue)"/>
+  <line x1="1203" y1="324" x2="1203" y2="353" stroke="#2563EB" stroke-width="2.2" marker-start="url(#arrBlue)" marker-end="url(#arrBlue)"/>
+  <rect x="615" y="328" width="170" height="22" rx="11" fill="#DBEAFE" stroke="#93C5FD" stroke-width="1"/>
+  <text x="700" y="343" text-anchor="middle" class="sans" font-size="11" font-weight="700" fill="#1D4ED8">Typed Invoke / Events</text>
+  <rect x="24" y="356" width="1352" height="80" rx="14" fill="#FFFBEB" stroke="#F59E0B" stroke-width="1.8"/>
+  <rect x="40" y="366" width="176" height="22" rx="6" fill="#D97706"/>
+  <text x="128" y="381" text-anchor="middle" class="sans" font-size="11" font-weight="700" fill="#FFFFFF" letter-spacing="0.5">LAYER 2 · IPC BRIDGE</text>
+  <text x="228" y="381" class="sans" font-size="13" font-weight="700" fill="#92400E">Tauri 2 Unidirectional Security &amp; Protocol Boundary</text>
+  <rect x="40" y="395" width="316" height="30" rx="8" fill="#FFFFFF" stroke="#FCD34D" stroke-width="1.2"/>
+  <text x="52" y="414" class="sans" font-size="11.5" font-weight="700" fill="#B45309">Typed JSON-RPC</text>
+  <text x="344" y="414" text-anchor="end" class="mono" font-size="10.2" font-weight="600" fill="#64748B">140 #[tauri::command]</text>
+  <rect x="374" y="395" width="316" height="30" rx="8" fill="#FFFFFF" stroke="#FCD34D" stroke-width="1.2"/>
+  <text x="386" y="414" class="sans" font-size="11.5" font-weight="700" fill="#B45309">Asset Protocol</text>
+  <text x="678" y="414" text-anchor="end" class="mono" font-size="10.2" font-weight="600" fill="#64748B">asset:// Audio Stream</text>
+  <rect x="708" y="395" width="316" height="30" rx="8" fill="#FFFFFF" stroke="#FCD34D" stroke-width="1.2"/>
+  <text x="720" y="414" class="sans" font-size="11.5" font-weight="700" fill="#B45309">Native OS Bridge</text>
+  <text x="1012" y="414" text-anchor="end" class="mono" font-size="10.2" font-weight="600" fill="#64748B">Dialogs &amp; Explorer</text>
+  <rect x="1042" y="395" width="316" height="30" rx="8" fill="#FFFFFF" stroke="#FCD34D" stroke-width="1.2"/>
+  <text x="1054" y="414" class="sans" font-size="11.5" font-weight="700" fill="#B45309">Strict Isolation</text>
+  <text x="1346" y="414" text-anchor="end" class="mono" font-size="10.2" font-weight="600" fill="#64748B">No Direct DB in UI</text>
+  <line x1="600" y1="438" x2="600" y2="467" stroke="#D97706" stroke-width="2.2" marker-start="url(#arrAmber)" marker-end="url(#arrAmber)"/>
+  <line x1="800" y1="438" x2="800" y2="467" stroke="#D97706" stroke-width="2.2" marker-start="url(#arrAmber)" marker-end="url(#arrAmber)"/>
+  <rect x="622" y="442" width="156" height="22" rx="11" fill="#FEF3C7" stroke="#FCD34D" stroke-width="1"/>
+  <text x="700" y="457" text-anchor="middle" class="sans" font-size="11" font-weight="700" fill="#B45309">Command Dispatch</text>
+  <rect x="24" y="470" width="1352" height="296" rx="14" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.6" stroke-dasharray="6 4"/>
+  <rect x="40" y="482" width="194" height="24" rx="6" fill="#334155"/>
+  <text x="137" y="498" text-anchor="middle" class="sans" font-size="11.5" font-weight="700" fill="#FFFFFF" letter-spacing="0.5">LAYER 3 · RUST BACKEND</text>
+  <text x="246" y="498" class="sans" font-size="13.5" font-weight="700" fill="#1E293B">Domain Services, Pure Algorithms &amp; Local Intelligence Runtime  (src-tauri · Tokio Async)</text>
+  <rect x="40" y="516" width="368" height="234" rx="12" fill="#F5F3FF" stroke="#8B5CF6" stroke-width="1.6" filter="url(#cardShadow)"/>
+  <rect x="40" y="516" width="368" height="38" rx="12" fill="#7C3AED"/>
+  <rect x="40" y="538" width="368" height="16" fill="#7C3AED"/>
+  <text x="54" y="540" class="sans" font-size="12" font-weight="700" fill="#FFFFFF">A · PURE DOMAIN CRATE</text>
+  <text x="396" y="540" text-anchor="end" class="mono" font-size="9.8" font-weight="600" fill="#DDD6FE">crates/mimir-core (Zero IO)</text>
+  <rect x="52" y="565" width="344" height="29" rx="7" fill="#FFFFFF" stroke="#C4B5FD" stroke-width="1.1"/>
+  <text x="62" y="584" class="sans" font-size="11" font-weight="700" fill="#5B21B6">FSRS Scheduler</text>
+  <text x="388" y="584" text-anchor="end" class="sans" font-size="9.8" font-weight="500" fill="#64748B">Memory stability &amp; intervals</text>
+  <rect x="52" y="601" width="344" height="29" rx="7" fill="#FFFFFF" stroke="#C4B5FD" stroke-width="1.1"/>
+  <text x="62" y="620" class="sans" font-size="11" font-weight="700" fill="#5B21B6">Diff &amp; Exam Grader</text>
+  <text x="388" y="620" text-anchor="end" class="sans" font-size="9.8" font-weight="500" fill="#64748B">Word / phoneme comparison</text>
+  <rect x="52" y="637" width="344" height="29" rx="7" fill="#FFFFFF" stroke="#C4B5FD" stroke-width="1.1"/>
+  <text x="62" y="656" class="sans" font-size="11" font-weight="700" fill="#5B21B6">Sync Merge Engine</text>
+  <text x="388" y="656" text-anchor="end" class="sans" font-size="9.8" font-weight="500" fill="#64748B">Tombstone &amp; conflict rules</text>
+  <rect x="52" y="673" width="344" height="29" rx="7" fill="#FFFFFF" stroke="#C4B5FD" stroke-width="1.1"/>
+  <text x="62" y="692" class="sans" font-size="11" font-weight="700" fill="#5B21B6">Content Parsers</text>
+  <text x="388" y="692" text-anchor="end" class="sans" font-size="9.8" font-weight="500" fill="#64748B">SRT · Markdown · Book packs</text>
+  <rect x="52" y="709" width="344" height="29" rx="7" fill="#FFFFFF" stroke="#C4B5FD" stroke-width="1.1"/>
+  <text x="62" y="728" class="sans" font-size="11" font-weight="700" fill="#5B21B6">Audio DSP &amp; Metrics</text>
+  <text x="388" y="728" text-anchor="end" class="sans" font-size="9.8" font-weight="500" fill="#64748B">Pitch contour &amp; speech rate</text>
+  <rect x="494" y="516" width="404" height="234" rx="12" fill="#ECFDF5" stroke="#10B981" stroke-width="1.8" filter="url(#cardShadow)"/>
+  <rect x="494" y="516" width="404" height="38" rx="12" fill="#059669"/>
+  <rect x="494" y="538" width="404" height="16" fill="#059669"/>
+  <text x="508" y="540" class="sans" font-size="12" font-weight="700" fill="#FFFFFF">B · FEATURE SERVICES</text>
+  <text x="886" y="540" text-anchor="end" class="mono" font-size="10" font-weight="600" fill="#A7F3D0">src-tauri/src/features/*</text>
+  <rect x="507" y="566" width="183" height="29" rx="7" fill="#FFFFFF" stroke="#6EE7B7" stroke-width="1.1"/>
+  <circle cx="520" cy="580.5" r="3.4" fill="#10B981"/>
+  <text x="530" y="585" class="sans" font-size="11" font-weight="600" fill="#065F46">Listening &amp; Audio</text>
+  <rect x="702" y="566" width="183" height="29" rx="7" fill="#FFFFFF" stroke="#6EE7B7" stroke-width="1.1"/>
+  <circle cx="715" cy="580.5" r="3.4" fill="#10B981"/>
+  <text x="725" y="585" class="sans" font-size="11" font-weight="600" fill="#065F46">Reading &amp; Books</text>
+  <rect x="507" y="602" width="183" height="29" rx="7" fill="#FFFFFF" stroke="#6EE7B7" stroke-width="1.1"/>
+  <circle cx="520" cy="616.5" r="3.4" fill="#10B981"/>
+  <text x="530" y="621" class="sans" font-size="11" font-weight="600" fill="#065F46">Writing &amp; GEC</text>
+  <rect x="702" y="602" width="183" height="29" rx="7" fill="#FFFFFF" stroke="#6EE7B7" stroke-width="1.1"/>
+  <circle cx="715" cy="616.5" r="3.4" fill="#10B981"/>
+  <text x="725" y="621" class="sans" font-size="11" font-weight="600" fill="#065F46">Speaking Session</text>
+  <rect x="507" y="638" width="183" height="29" rx="7" fill="#FFFFFF" stroke="#6EE7B7" stroke-width="1.1"/>
+  <circle cx="520" cy="652.5" r="3.4" fill="#10B981"/>
+  <text x="530" y="657" class="sans" font-size="11" font-weight="600" fill="#065F46">Vocabulary &amp; Lookup</text>
+  <rect x="702" y="638" width="183" height="29" rx="7" fill="#FFFFFF" stroke="#6EE7B7" stroke-width="1.1"/>
+  <circle cx="715" cy="652.5" r="3.4" fill="#10B981"/>
+  <text x="725" y="657" class="sans" font-size="11" font-weight="600" fill="#065F46">FSRS Review</text>
+  <rect x="507" y="674" width="183" height="29" rx="7" fill="#FFFFFF" stroke="#6EE7B7" stroke-width="1.1"/>
+  <circle cx="520" cy="688.5" r="3.4" fill="#10B981"/>
+  <text x="530" y="693" class="sans" font-size="11" font-weight="600" fill="#065F46">Paraphrase Vault</text>
+  <rect x="702" y="674" width="183" height="29" rx="7" fill="#FFFFFF" stroke="#6EE7B7" stroke-width="1.1"/>
+  <circle cx="715" cy="688.5" r="3.4" fill="#10B981"/>
+  <text x="725" y="693" class="sans" font-size="11" font-weight="600" fill="#065F46">Syntax &amp; Translation</text>
+  <rect x="507" y="710" width="183" height="29" rx="7" fill="#FFFFFF" stroke="#6EE7B7" stroke-width="1.1"/>
+  <circle cx="520" cy="724.5" r="3.4" fill="#10B981"/>
+  <text x="530" y="729" class="sans" font-size="11" font-weight="600" fill="#065F46">AI Coach &amp; Mock</text>
+  <rect x="702" y="710" width="183" height="29" rx="7" fill="#FFFFFF" stroke="#6EE7B7" stroke-width="1.1"/>
+  <circle cx="715" cy="724.5" r="3.4" fill="#10B981"/>
+  <text x="725" y="729" class="sans" font-size="11" font-weight="600" fill="#065F46">Backup &amp; LAN Sync</text>
+  <rect x="988" y="516" width="372" height="234" rx="12" fill="#FFF1F2" stroke="#F43F5E" stroke-width="1.6" filter="url(#cardShadow)"/>
+  <rect x="988" y="516" width="372" height="38" rx="12" fill="#E11D48"/>
+  <rect x="988" y="538" width="372" height="16" fill="#E11D48"/>
+  <text x="1002" y="540" class="sans" font-size="12" font-weight="700" fill="#FFFFFF">C · LOCAL AI &amp; MEDIA</text>
+  <text x="1348" y="540" text-anchor="end" class="mono" font-size="9.8" font-weight="600" fill="#FECDD3">On-Device Native Engines</text>
+  <rect x="1000" y="565" width="348" height="29" rx="7" fill="#FFFFFF" stroke="#FDA4AF" stroke-width="1.1"/>
+  <text x="1010" y="584" class="sans" font-size="11" font-weight="700" fill="#9F1239">ONNX Runtime (ort)</text>
+  <text x="1340" y="584" text-anchor="end" class="sans" font-size="9.8" font-weight="500" fill="#64748B">Zero-copy OPUS-MT &amp; syntax</text>
+  <rect x="1000" y="601" width="348" height="29" rx="7" fill="#FFFFFF" stroke="#FDA4AF" stroke-width="1.1"/>
+  <text x="1010" y="620" class="sans" font-size="11" font-weight="700" fill="#9F1239">Sherpa-ONNX</text>
+  <text x="1340" y="620" text-anchor="end" class="sans" font-size="9.8" font-weight="500" fill="#64748B">Offline ASR &amp; local TTS</text>
+  <rect x="1000" y="637" width="348" height="29" rx="7" fill="#FFFFFF" stroke="#FDA4AF" stroke-width="1.1"/>
+  <text x="1010" y="656" class="sans" font-size="11" font-weight="700" fill="#9F1239">Harper Core</text>
+  <text x="1340" y="656" text-anchor="end" class="sans" font-size="9.8" font-weight="500" fill="#64748B">Offline English grammar check</text>
+  <rect x="1000" y="673" width="348" height="29" rx="7" fill="#FFFFFF" stroke="#FDA4AF" stroke-width="1.1"/>
+  <text x="1010" y="692" class="sans" font-size="11" font-weight="700" fill="#9F1239">Symphonia</text>
+  <text x="1340" y="692" text-anchor="end" class="sans" font-size="9.8" font-weight="500" fill="#64748B">Native MP3 / WAV / AAC decode</text>
+  <rect x="1000" y="709" width="348" height="29" rx="7" fill="#FFFFFF" stroke="#FDA4AF" stroke-width="1.1"/>
+  <text x="1010" y="728" class="sans" font-size="11" font-weight="700" fill="#9F1239">Model Manager &amp; TTS</text>
+  <text x="1340" y="728" text-anchor="end" class="sans" font-size="9.8" font-weight="500" fill="#64748B">Catalog · Pluggable voices</text>
+  <line x1="491" y1="648" x2="413" y2="648" stroke="#7C3AED" stroke-width="2.2" marker-end="url(#arrPurple)"/>
+  <rect x="415.0" y="620" width="72" height="19" rx="9" fill="#F5F3FF" stroke="#C4B5FD" stroke-width="1"/>
+  <text x="451.0" y="633" text-anchor="middle" class="sans" font-size="9.5" font-weight="700" fill="#6D28D9">Pure Calls</text>
+  <line x1="901" y1="648" x2="983" y2="648" stroke="#E11D48" stroke-width="2.2" marker-end="url(#arrRose)"/>
+  <rect x="902.0" y="620" width="82" height="19" rx="9" fill="#FFF1F2" stroke="#FDA4AF" stroke-width="1"/>
+  <text x="943.0" y="633" text-anchor="middle" class="mono" font-size="8.6" font-weight="700" fill="#BE123C">spawn_blocking</text>
+  <line x1="198.0" y1="770" x2="198.0" y2="824" stroke="#0D9488" stroke-width="2.2" marker-start="url(#arrTeal)" marker-end="url(#arrTeal)"/>
+  <rect x="136.0" y="787" width="124" height="20" rx="10" fill="#FFFFFF" stroke="#0D9488" stroke-width="1"/>
+  <text x="198.0" y="801" text-anchor="middle" class="sans" font-size="10" font-weight="700" fill="#0D9488">Parameterized SQL</text>
+  <line x1="532.0" y1="770" x2="532.0" y2="824" stroke="#0284C7" stroke-width="2.2" marker-end="url(#arrSky)"/>
+  <rect x="470.0" y="787" width="124" height="20" rx="10" fill="#FFFFFF" stroke="#0284C7" stroke-width="1"/>
+  <text x="532.0" y="801" text-anchor="middle" class="sans" font-size="10" font-weight="700" fill="#0284C7">Read-Only Assets</text>
+  <line x1="866.0" y1="770" x2="866.0" y2="824" stroke="#EA580C" stroke-width="2.2" marker-start="url(#arrOrange)" marker-end="url(#arrOrange)"/>
+  <rect x="804.0" y="787" width="124" height="20" rx="10" fill="#FFFFFF" stroke="#EA580C" stroke-width="1"/>
+  <text x="866.0" y="801" text-anchor="middle" class="sans" font-size="10" font-weight="700" fill="#EA580C">LAN / Backup IO</text>
+  <line x1="1200.0" y1="770" x2="1200.0" y2="824" stroke="#DB2777" stroke-width="2.2" stroke-dasharray="5 3" marker-start="url(#arrPink)" marker-end="url(#arrPink)"/>
+  <rect x="1138.0" y="787" width="124" height="20" rx="10" fill="#FFFFFF" stroke="#DB2777" stroke-width="1"/>
+  <text x="1200.0" y="801" text-anchor="middle" class="sans" font-size="10" font-weight="700" fill="#DB2777">Optional HTTPS</text>
+  <rect x="24" y="828" width="1352" height="158" rx="14" fill="#F0FDFA" stroke="#14B8A6" stroke-width="1.6"/>
+  <rect x="40" y="838" width="252" height="22" rx="6" fill="#0F766E"/>
+  <text x="166" y="853" text-anchor="middle" class="sans" font-size="11" font-weight="700" fill="#FFFFFF" letter-spacing="0.4">LAYER 4 · PERSISTENCE &amp; CONNECTIVITY</text>
+  <text x="304" y="853" class="sans" font-size="13" font-weight="700" fill="#134E4A">Local-First Storage, Bundled Offline Resources &amp; Optional External Peers</text>
+  <rect x="40" y="868" width="316" height="106" rx="10" fill="#CCFBF1" stroke="#0D9488" stroke-width="1.4" filter="url(#cardShadow)"/>
+  <text x="54" y="889" class="sans" font-size="12.5" font-weight="700" fill="#115E59">SQLite WAL Engine</text>
+  <text x="342" y="889" text-anchor="end" class="mono" font-size="9.5" font-weight="600" fill="#475569">%APPDATA%/com.ieltslite.app</text>
+  <rect x="52" y="896" width="292" height="18" rx="4" fill="#FFFFFF" fill-opacity="0.82"/>
+  <circle cx="62" cy="905" r="2.8" fill="#0D9488"/>
+  <text x="72" y="909" class="sans" font-size="10.8" font-weight="600" fill="#1E293B">WAL + PRAGMA Tuning</text>
+  <rect x="52" y="917" width="292" height="18" rx="4" fill="#FFFFFF" fill-opacity="0.82"/>
+  <circle cx="62" cy="926" r="2.8" fill="#0D9488"/>
+  <text x="72" y="930" class="sans" font-size="10.8" font-weight="600" fill="#1E293B">Schema Migrations (v8)</text>
+  <rect x="52" y="938" width="292" height="18" rx="4" fill="#FFFFFF" fill-opacity="0.82"/>
+  <circle cx="62" cy="947" r="2.8" fill="#0D9488"/>
+  <text x="72" y="951" class="sans" font-size="10.8" font-weight="600" fill="#1E293B">Soft-Delete Tombstones</text>
+  <rect x="374" y="868" width="316" height="106" rx="10" fill="#E0F2FE" stroke="#0284C7" stroke-width="1.4" filter="url(#cardShadow)"/>
+  <text x="388" y="889" class="sans" font-size="12.5" font-weight="700" fill="#075985">Bundled Offline Assets</text>
+  <text x="676" y="889" text-anchor="end" class="mono" font-size="9.5" font-weight="600" fill="#475569">Shipped Inside Installer</text>
+  <rect x="386" y="896" width="292" height="18" rx="4" fill="#FFFFFF" fill-opacity="0.82"/>
+  <circle cx="396" cy="905" r="2.8" fill="#0284C7"/>
+  <text x="406" y="909" class="sans" font-size="10.8" font-weight="600" fill="#1E293B">ecdict_lite.db Dictionary</text>
+  <rect x="386" y="917" width="292" height="18" rx="4" fill="#FFFFFF" fill-opacity="0.82"/>
+  <circle cx="396" cy="926" r="2.8" fill="#0284C7"/>
+  <text x="406" y="930" class="sans" font-size="10.8" font-weight="600" fill="#1E293B">22 IELTS Vocab Chapters</text>
+  <rect x="386" y="938" width="292" height="18" rx="4" fill="#FFFFFF" fill-opacity="0.82"/>
+  <circle cx="396" cy="947" r="2.8" fill="#0284C7"/>
+  <text x="406" y="951" class="sans" font-size="10.8" font-weight="600" fill="#1E293B">Demo Pack &amp; Win-x64 DLLs</text>
+  <rect x="708" y="868" width="316" height="106" rx="10" fill="#FFEDD5" stroke="#EA580C" stroke-width="1.4" filter="url(#cardShadow)"/>
+  <text x="722" y="889" class="sans" font-size="12.5" font-weight="700" fill="#9A3412">Backup &amp; LAN Sync</text>
+  <text x="1010" y="889" text-anchor="end" class="mono" font-size="9.5" font-weight="600" fill="#475569">Device-to-Device Local</text>
+  <rect x="720" y="896" width="292" height="18" rx="4" fill="#FFFFFF" fill-opacity="0.82"/>
+  <circle cx="730" cy="905" r="2.8" fill="#EA580C"/>
+  <text x="740" y="909" class="sans" font-size="10.8" font-weight="600" fill="#1E293B">.mimir-backup Archive</text>
+  <rect x="720" y="917" width="292" height="18" rx="4" fill="#FFFFFF" fill-opacity="0.82"/>
+  <circle cx="730" cy="926" r="2.8" fill="#EA580C"/>
+  <text x="740" y="930" class="sans" font-size="10.8" font-weight="600" fill="#1E293B">HMAC-SHA256 Challenge Auth</text>
+  <rect x="720" y="938" width="292" height="18" rx="4" fill="#FFFFFF" fill-opacity="0.82"/>
+  <circle cx="730" cy="947" r="2.8" fill="#EA580C"/>
+  <text x="740" y="951" class="sans" font-size="10.8" font-weight="600" fill="#1E293B">Auto Audio Asset Linking</text>
+  <rect x="1042" y="868" width="316" height="106" rx="10" fill="#FCE7F3" stroke="#DB2777" stroke-width="1.4" stroke-dasharray="5 3" filter="url(#cardShadow)"/>
+  <text x="1056" y="889" class="sans" font-size="12.5" font-weight="700" fill="#9D174D">Optional Cloud AI API</text>
+  <text x="1344" y="889" text-anchor="end" class="mono" font-size="9.5" font-weight="600" fill="#475569">Disabled Until Configured</text>
+  <rect x="1054" y="896" width="292" height="18" rx="4" fill="#FFFFFF" fill-opacity="0.82"/>
+  <circle cx="1064" cy="905" r="2.8" fill="#DB2777"/>
+  <text x="1074" y="909" class="sans" font-size="10.8" font-weight="600" fill="#1E293B">OpenAI-Compatible Client</text>
+  <rect x="1054" y="917" width="292" height="18" rx="4" fill="#FFFFFF" fill-opacity="0.82"/>
+  <circle cx="1064" cy="926" r="2.8" fill="#DB2777"/>
+  <text x="1074" y="930" class="sans" font-size="10.8" font-weight="600" fill="#1E293B">Header-Only Key Redaction</text>
+  <rect x="1054" y="938" width="292" height="18" rx="4" fill="#FFFFFF" fill-opacity="0.82"/>
+  <circle cx="1064" cy="947" r="2.8" fill="#DB2777"/>
+  <text x="1074" y="951" class="sans" font-size="10.8" font-weight="600" fill="#1E293B">Zero DB Lock Across Await</text>
+  <rect x="24" y="1002" width="1352" height="32" rx="8" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <rect x="44" y="1012" width="12" height="12" rx="3" fill="#2563EB"/>
+  <text x="62" y="1022" class="sans" font-size="11.2" font-weight="600" fill="#334155">Frontend (Vue 3)</text>
+  <rect x="234" y="1012" width="12" height="12" rx="3" fill="#D97706"/>
+  <text x="252" y="1022" class="sans" font-size="11.2" font-weight="600" fill="#334155">Tauri 2 IPC Bridge</text>
+  <rect x="424" y="1012" width="12" height="12" rx="3" fill="#059669"/>
+  <text x="442" y="1022" class="sans" font-size="11.2" font-weight="600" fill="#334155">Rust Feature Services</text>
+  <rect x="614" y="1012" width="12" height="12" rx="3" fill="#7C3AED"/>
+  <text x="632" y="1022" class="sans" font-size="11.2" font-weight="600" fill="#334155">Pure Core Crate</text>
+  <rect x="804" y="1012" width="12" height="12" rx="3" fill="#E11D48"/>
+  <text x="822" y="1022" class="sans" font-size="11.2" font-weight="600" fill="#334155">Local AI &amp; Media</text>
+  <rect x="994" y="1012" width="12" height="12" rx="3" fill="#0D9488"/>
+  <text x="1012" y="1022" class="sans" font-size="11.2" font-weight="600" fill="#334155">Local Storage</text>
+  <rect x="1184" y="1012" width="12" height="12" rx="3" fill="#DB2777"/>
+  <text x="1202" y="1022" class="sans" font-size="11.2" font-weight="600" fill="#334155">Optional Network (Dashed)</text>
+</svg>
