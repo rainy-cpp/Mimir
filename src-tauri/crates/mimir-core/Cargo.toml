@@ -1,0 +1,17 @@
+[package]
+name = "mimir-core"
+version = "2.0.0"
+description = "Pure functional algorithmic core for Mimir (zero IO, zero DB, zero Tauri, zero system clock)"
+edition = "2021"
+rust-version = "1.92"
+
+[lints]
+workspace = true
+
+[dependencies]
+quick-xml = "0.42"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+serde_yaml_ng = "0.10"
+thiserror = "2"
+zip = { version = "9", default-features = false, features = ["deflate"] }

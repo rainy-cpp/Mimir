@@ -1,0 +1,5 @@
+/target/
+/gen/
+*.db-journal
+*.db-wal
+*.db-shm

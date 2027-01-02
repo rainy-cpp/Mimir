@@ -1,0 +1,68 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Mimir",
+  "version": "2.0.0",
+  "identifier": "com.ieltslite.app",
+  "build": {
+    "beforeDevCommand": "node scripts/tauri-dev-frontend.mjs",
+    "devUrl": "http://localhost:1420",
+    "beforeBuildCommand": "node scripts/tauri-build-frontend.mjs",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "windows": [
+      {
+        "label": "main",
+        "title": "Mimir",
+        "width": 1440,
+        "height": 920,
+        "minWidth": 960,
+        "minHeight": 680,
+        "center": true,
+        "resizable": true,
+        "fullscreen": false,
+        "visible": true
+      }
+    ],
+    "security": {
+      "csp": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: asset: http://asset.localhost; media-src 'self' blob: asset: http://asset.localhost; font-src 'self' data:; connect-src 'self' ipc: http://ipc.localhost http://localhost:1420 ws://localhost:1420 ws://localhost:1421",
+      "assetProtocol": {
+        "enable": true,
+        "scope": ["$APPDATA/**", "$APPLOCALDATA/**", "$CACHE/**", "$TEMP/**"]
+      }
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["nsis"],
+    "windows": {
+      "webviewInstallMode": {
+        "type": "downloadBootstrapper"
+      },
+      "nsis": {
+        "installMode": "both",
+        "languages": ["SimpChinese", "English"],
+        "displayLanguageSelector": false
+      }
+    },
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.ico",
+      "icons/icon.icns"
+    ],
+    "resources": {
+      "resources/ecdict_lite.db": "resources/ecdict_lite.db",
+      "resources/demo/*": "resources/demo/",
+      "resources/ielts_vocab_chapters/*": "resources/ielts_vocab_chapters/",
+      "resources/ielts_sentence_patterns.md": "resources/ielts_sentence_patterns.md",
+      "resources/native/win-x64/*.dll": "./"
+    },
+    "copyright": "Copyright © 2026 Mimir Contributors",
+    "homepage": "https://github.com/rainy-cpp/Mimir",
+    "category": "Education",
+    "shortDescription": "Local-first IELTS listening, reading, writing & speaking studio",
+    "longDescription": "Mimir combines sentence-level listening dictation, IELTS reading & mock exams, offline dictionary, writing coaching, speaking practice and FSRS spaced repetition with pluggable multi-accent TTS. All learning data stays on your device."
+  }
+}

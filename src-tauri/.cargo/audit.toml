@@ -1,0 +1,23 @@
+# cargo-audit configuration for the Mimir workspace.
+#
+# The following zip advisories all concern `zip < 9.0.0`. Our own ZIP use
+# (mimir-core `file_parser.rs`, zip 9.10.1) is patched. Two older copies remain
+# in Cargo.lock from upstream crates that pin their own versions:
+#   * harper-core 3.2.0 -> zip 8.6.0: only calls `ZipArchive::new` +
+#     `by_index` on its bundled in-memory Weirpack archives (read-only, never
+#     `extract*`, symlink targets, AES entries or `ZipStreamReader`).
+#   * candle-core 0.9.2 (optional burn feature) -> zip 7.4.0: not built on the
+#     Windows host target / not reachable from our dependency features.
+# They are accepted here with this reachability note; re-evaluate when
+# harper-core publishes a release that bumps its zip dependency to >= 9.
+[advisories]
+ignore = [
+    "RUSTSEC-2026-0367",
+    "RUSTSEC-2026-0368",
+    "RUSTSEC-2026-0369",
+    "RUSTSEC-2026-0429",
+    "RUSTSEC-2026-0545",
+    "RUSTSEC-2026-0546",
+    "RUSTSEC-2026-0547",
+    "RUSTSEC-2026-0548",
+]

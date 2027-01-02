@@ -1,0 +1,31 @@
+1
+00:00:00,800 --> 00:00:04,660
+Good morning, I'm calling about the two-bedroom apartment on Maple Street.
+
+2
+00:00:05,310 --> 00:00:09,248
+The rent is eight hundred and fifty pounds a month, including water and internet.
+
+3
+00:00:09,898 --> 00:00:13,048
+I'm afraid the parking space is not included in the price.
+
+4
+00:00:13,698 --> 00:00:16,015
+Could you tell me when the accommodation will be available?
+
+5
+00:00:16,665 --> 00:00:19,111
+It should be ready from the first of September.
+
+6
+00:00:19,761 --> 00:00:22,942
+You'll need to pay a deposit of one month's rent before you move in.
+
+7
+00:00:23,592 --> 00:00:27,296
+The nearest supermarket is just a five-minute walk from the building.
+
+8
+00:00:27,946 --> 00:00:32,161
+That sounds perfect. I'd like to arrange a viewing this weekend.

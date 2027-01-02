@@ -1,0 +1,1246 @@
+{
+  "tool": "scripts/data/generate_demo_audio.py",
+  "python": "3.12.10",
+  "edge_tts_version": "7.4.3",
+  "mutagen_version": "1.48.1",
+  "ffmpeg_version": "ffmpeg version 9.0.2-essentials_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers",
+  "proxy_used": "http://127.0.0.1:7897",
+  "only": [
+    "garden"
+  ],
+  "force_synth": true,
+  "work_dir": "D:\\Tools\\ielts-toolchain\\tts-work\\ielts-demo-garden-120",
+  "existing_untouched_verified": [
+    "campus.mp3",
+    "campus.srt",
+    "renting.mp3",
+    "renting.srt"
+  ],
+  "existing_untouched_sha256": {
+    "renting.mp3": "38c39e3ee0790350352c107049e91d41ae188f93e9a38b25c51db23c707abe62",
+    "renting.srt": "fcaf76f826649dd9026b1fc3f2a62694c68fd94e2b6f389e0512fd05fc45277e",
+    "campus.mp3": "3f12210994440280697594fc601b13dac88ce317554b12020b4bb7968f52f668",
+    "campus.srt": "650cc8882cc81f98416743cd39febf659af09ec1933551b89a4ea5b5089664b5"
+  },
+  "timeline_constants_ms": {
+    "lead": 800,
+    "gap": 650,
+    "tail": 1500
+  },
+  "datasets": {
+    "renting": {
+      "key": "renting",
+      "id": "mat_4356474dbdaf637ab358f4d6",
+      "catalog_version": 1,
+      "title": "租房咨询 · Renting a Flat",
+      "audio_file": "renting.mp3",
+      "srt_file": "renting.srt",
+      "voices": [
+        "en-GB-SoniaNeural",
+        "en-GB-RyanNeural"
+      ],
+      "voice_assignment": [
+        "en-GB-SoniaNeural",
+        "en-GB-RyanNeural",
+        "en-GB-SoniaNeural",
+        "en-GB-RyanNeural",
+        "en-GB-SoniaNeural",
+        "en-GB-RyanNeural",
+        "en-GB-SoniaNeural",
+        "en-GB-RyanNeural"
+      ],
+      "rate": "0%",
+      "edge_tts_rate": "+0%",
+      "pace_audit": {
+        "word_count": 93,
+        "speech_span_ms": 26811,
+        "speech_wpm": 208.1,
+        "min_speech_wpm": 150.0,
+        "max_speech_wpm": 280.0,
+        "required_duration_range_s": [
+          20.0,
+          70.0
+        ],
+        "natural_rate_guard_pct": [
+          -10.0,
+          30.0
+        ],
+        "note": "WPM = word_count / sum(SRT entry spans) * 60; natural 0% rate target, slow synthesis rejected",
+        "rate": "0%",
+        "rate_pct": 0.0,
+        "edge_tts_rate": "+0%"
+      },
+      "audio": {
+        "bytes": 539863,
+        "sha256": "38c39e3ee0790350352c107049e91d41ae188f93e9a38b25c51db23c707abe62",
+        "header": "ID3",
+        "first_bytes_hex": "49443303",
+        "duration_s": 33.698,
+        "duration_ms": 33698,
+        "bitrate_bps": 128000,
+        "sample_rate": 44100,
+        "channels": 1,
+        "tags": {
+          "title": "租房咨询 · Renting a Flat",
+          "artist": "IELTS-Lite (Microsoft Edge-TTS synthetic voice)",
+          "album": "IELTS-Lite Demo"
+        },
+        "ffmpeg_decoded_duration_s": 33.661,
+        "ffmpeg_decoded_samples": 1484460
+      },
+      "srt": {
+        "bytes": 791,
+        "sha256": "fcaf76f826649dd9026b1fc3f2a62694c68fd94e2b6f389e0512fd05fc45277e",
+        "entries": 8,
+        "first_start_ms": 800,
+        "last_end_ms": 32161,
+        "gaps_ms": [
+          650,
+          650,
+          650,
+          650,
+          650,
+          650,
+          650
+        ],
+        "timestamps": [
+          {
+            "index": 1,
+            "start_ms": 800,
+            "end_ms": 4660,
+            "start_srt": "00:00:00,800",
+            "end_srt": "00:00:04,660"
+          },
+          {
+            "index": 2,
+            "start_ms": 5310,
+            "end_ms": 9248,
+            "start_srt": "00:00:05,310",
+            "end_srt": "00:00:09,248"
+          },
+          {
+            "index": 3,
+            "start_ms": 9898,
+            "end_ms": 13048,
+            "start_srt": "00:00:09,898",
+            "end_srt": "00:00:13,048"
+          },
+          {
+            "index": 4,
+            "start_ms": 13698,
+            "end_ms": 16015,
+            "start_srt": "00:00:13,698",
+            "end_srt": "00:00:16,015"
+          },
+          {
+            "index": 5,
+            "start_ms": 16665,
+            "end_ms": 19111,
+            "start_srt": "00:00:16,665",
+            "end_srt": "00:00:19,111"
+          },
+          {
+            "index": 6,
+            "start_ms": 19761,
+            "end_ms": 22942,
+            "start_srt": "00:00:19,761",
+            "end_srt": "00:00:22,942"
+          },
+          {
+            "index": 7,
+            "start_ms": 23592,
+            "end_ms": 27296,
+            "start_srt": "00:00:23,592",
+            "end_srt": "00:00:27,296"
+          },
+          {
+            "index": 8,
+            "start_ms": 27946,
+            "end_ms": 32161,
+            "start_srt": "00:00:27,946",
+            "end_srt": "00:00:32,161"
+          }
+        ]
+      },
+      "alignment_audit": {
+        "method": "ffmpeg decode final MP3 -> 44.1k mono PCM; a 10 ms window is active if its peak sample > 300/32768; adjacent active windows separated by < 250 ms are merged. Each SRT entry may own several active regions only because a listed sentence can contain an internal grammatical pause; the first region's onset and the last region's end are compared against the entry timestamps, and no active region may fall outside an entry. Gap samples between entries are also checked for peak amplitude.",
+        "detected_segments_ms": [
+          {
+            "start_ms": 820,
+            "end_ms": 4640
+          },
+          {
+            "start_ms": 5330,
+            "end_ms": 9230
+          },
+          {
+            "start_ms": 9920,
+            "end_ms": 13030
+          },
+          {
+            "start_ms": 13720,
+            "end_ms": 15990
+          },
+          {
+            "start_ms": 16680,
+            "end_ms": 19090
+          },
+          {
+            "start_ms": 19780,
+            "end_ms": 22910
+          },
+          {
+            "start_ms": 23610,
+            "end_ms": 27270
+          },
+          {
+            "start_ms": 27970,
+            "end_ms": 29110
+          },
+          {
+            "start_ms": 30080,
+            "end_ms": 32140
+          }
+        ],
+        "active_regions_per_entry": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2
+        ],
+        "gap_peak_abs_samples": [
+          3,
+          3,
+          2,
+          1,
+          1,
+          2,
+          2
+        ],
+        "gap_peak_limit": 150,
+        "start_deviation_ms": [
+          20.0,
+          20.0,
+          22.0,
+          22.0,
+          15.0,
+          19.0,
+          18.0,
+          24.0
+        ],
+        "end_deviation_ms": [
+          -20.0,
+          -18.0,
+          -18.0,
+          -25.0,
+          -21.0,
+          -32.0,
+          -26.0,
+          -21.0
+        ],
+        "max_abs_start_deviation_ms": 24.0,
+        "max_abs_end_deviation_ms": 32.0
+      },
+      "checks": {
+        "passed": true,
+        "problems": []
+      },
+      "timing": {
+        "lead_ms": 800,
+        "gap_ms": 650,
+        "tail_ms": 1500,
+        "master_pcm_samples": 1484460,
+        "master_pcm_duration_s": 33.661,
+        "sentences": [
+          {
+            "index": 1,
+            "voice": "en-GB-SoniaNeural",
+            "raw_decoded_ms": 4848.0,
+            "speech_ms": 3860.4,
+            "speech_samples": 170244
+          },
+          {
+            "index": 2,
+            "voice": "en-GB-RyanNeural",
+            "raw_decoded_ms": 4968.0,
+            "speech_ms": 3937.6,
+            "speech_samples": 173649
+          },
+          {
+            "index": 3,
+            "voice": "en-GB-SoniaNeural",
+            "raw_decoded_ms": 4152.0,
+            "speech_ms": 3149.9,
+            "speech_samples": 138909
+          },
+          {
+            "index": 4,
+            "voice": "en-GB-RyanNeural",
+            "raw_decoded_ms": 3336.0,
+            "speech_ms": 2316.8,
+            "speech_samples": 102173
+          },
+          {
+            "index": 5,
+            "voice": "en-GB-SoniaNeural",
+            "raw_decoded_ms": 3432.0,
+            "speech_ms": 2446.6,
+            "speech_samples": 107894
+          },
+          {
+            "index": 6,
+            "voice": "en-GB-RyanNeural",
+            "raw_decoded_ms": 4224.0,
+            "speech_ms": 3180.9,
+            "speech_samples": 140276
+          },
+          {
+            "index": 7,
+            "voice": "en-GB-SoniaNeural",
+            "raw_decoded_ms": 4704.0,
+            "speech_ms": 3704.2,
+            "speech_samples": 163357
+          },
+          {
+            "index": 8,
+            "voice": "en-GB-RyanNeural",
+            "raw_decoded_ms": 5256.0,
+            "speech_ms": 4214.8,
+            "speech_samples": 185873
+          }
+        ],
+        "srt_entries_ms": [
+          {
+            "index": 1,
+            "start_ms": 800,
+            "end_ms": 4660
+          },
+          {
+            "index": 2,
+            "start_ms": 5310,
+            "end_ms": 9248
+          },
+          {
+            "index": 3,
+            "start_ms": 9898,
+            "end_ms": 13048
+          },
+          {
+            "index": 4,
+            "start_ms": 13698,
+            "end_ms": 16015
+          },
+          {
+            "index": 5,
+            "start_ms": 16665,
+            "end_ms": 19111
+          },
+          {
+            "index": 6,
+            "start_ms": 19761,
+            "end_ms": 22942
+          },
+          {
+            "index": 7,
+            "start_ms": 23592,
+            "end_ms": 27296
+          },
+          {
+            "index": 8,
+            "start_ms": 27946,
+            "end_ms": 32161
+          }
+        ]
+      },
+      "generation_mode": "verified_only_not_rewritten"
+    },
+    "campus": {
+      "key": "campus",
+      "id": "mat_ffe7830d12b2921f6ff3f5fe",
+      "catalog_version": 1,
+      "title": "校园图书馆 · Campus Library",
+      "audio_file": "campus.mp3",
+      "srt_file": "campus.srt",
+      "voices": [
+        "en-GB-SoniaNeural"
+      ],
+      "voice_assignment": [
+        "en-GB-SoniaNeural",
+        "en-GB-SoniaNeural",
+        "en-GB-SoniaNeural",
+        "en-GB-SoniaNeural",
+        "en-GB-SoniaNeural",
+        "en-GB-SoniaNeural",
+        "en-GB-SoniaNeural",
+        "en-GB-SoniaNeural"
+      ],
+      "rate": "0%",
+      "edge_tts_rate": "+0%",
+      "pace_audit": {
+        "word_count": 99,
+        "speech_span_ms": 31901,
+        "speech_wpm": 186.2,
+        "min_speech_wpm": 150.0,
+        "max_speech_wpm": 280.0,
+        "required_duration_range_s": [
+          20.0,
+          70.0
+        ],
+        "natural_rate_guard_pct": [
+          -10.0,
+          30.0
+        ],
+        "note": "WPM = word_count / sum(SRT entry spans) * 60; natural 0% rate target, slow synthesis rejected",
+        "rate": "0%",
+        "rate_pct": 0.0,
+        "edge_tts_rate": "+0%"
+      },
+      "audio": {
+        "bytes": 621367,
+        "sha256": "3f12210994440280697594fc601b13dac88ce317554b12020b4bb7968f52f668",
+        "header": "ID3",
+        "first_bytes_hex": "49443303",
+        "duration_s": 38.792,
+        "duration_ms": 38792,
+        "bitrate_bps": 128000,
+        "sample_rate": 44100,
+        "channels": 1,
+        "tags": {
+          "title": "校园图书馆 · Campus Library",
+          "artist": "IELTS-Lite (Microsoft Edge-TTS synthetic voice)",
+          "album": "IELTS-Lite Demo"
+        },
+        "ffmpeg_decoded_duration_s": 38.751,
+        "ffmpeg_decoded_samples": 1708941
+      },
+      "srt": {
+        "bytes": 825,
+        "sha256": "650cc8882cc81f98416743cd39febf659af09ec1933551b89a4ea5b5089664b5",
+        "entries": 8,
+        "first_start_ms": 800,
+        "last_end_ms": 37251,
+        "gaps_ms": [
+          650,
+          650,
+          650,
+          650,
+          650,
+          650,
+          650
+        ],
+        "timestamps": [
+          {
+            "index": 1,
+            "start_ms": 800,
+            "end_ms": 5875,
+            "start_srt": "00:00:00,800",
+            "end_srt": "00:00:05,875"
+          },
+          {
+            "index": 2,
+            "start_ms": 6525,
+            "end_ms": 10769,
+            "start_srt": "00:00:06,525",
+            "end_srt": "00:00:10,769"
+          },
+          {
+            "index": 3,
+            "start_ms": 11419,
+            "end_ms": 14672,
+            "start_srt": "00:00:11,419",
+            "end_srt": "00:00:14,672"
+          },
+          {
+            "index": 4,
+            "start_ms": 15322,
+            "end_ms": 18898,
+            "start_srt": "00:00:15,322",
+            "end_srt": "00:00:18,898"
+          },
+          {
+            "index": 5,
+            "start_ms": 19548,
+            "end_ms": 23175,
+            "start_srt": "00:00:19,548",
+            "end_srt": "00:00:23,175"
+          },
+          {
+            "index": 6,
+            "start_ms": 23825,
+            "end_ms": 27637,
+            "start_srt": "00:00:23,825",
+            "end_srt": "00:00:27,637"
+          },
+          {
+            "index": 7,
+            "start_ms": 28287,
+            "end_ms": 32661,
+            "start_srt": "00:00:28,287",
+            "end_srt": "00:00:32,661"
+          },
+          {
+            "index": 8,
+            "start_ms": 33311,
+            "end_ms": 37251,
+            "start_srt": "00:00:33,311",
+            "end_srt": "00:00:37,251"
+          }
+        ]
+      },
+      "alignment_audit": {
+        "method": "ffmpeg decode final MP3 -> 44.1k mono PCM; a 10 ms window is active if its peak sample > 300/32768; adjacent active windows separated by < 250 ms are merged. Each SRT entry may own several active regions only because a listed sentence can contain an internal grammatical pause; the first region's onset and the last region's end are compared against the entry timestamps, and no active region may fall outside an entry. Gap samples between entries are also checked for peak amplitude.",
+        "detected_segments_ms": [
+          {
+            "start_ms": 820,
+            "end_ms": 5850
+          },
+          {
+            "start_ms": 6540,
+            "end_ms": 10750
+          },
+          {
+            "start_ms": 11440,
+            "end_ms": 14650
+          },
+          {
+            "start_ms": 15340,
+            "end_ms": 18880
+          },
+          {
+            "start_ms": 19570,
+            "end_ms": 23150
+          },
+          {
+            "start_ms": 23840,
+            "end_ms": 27620
+          },
+          {
+            "start_ms": 28310,
+            "end_ms": 32640
+          },
+          {
+            "start_ms": 33330,
+            "end_ms": 37230
+          }
+        ],
+        "active_regions_per_entry": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "gap_peak_abs_samples": [
+          4,
+          4,
+          1,
+          1,
+          2,
+          0,
+          1
+        ],
+        "gap_peak_limit": 150,
+        "start_deviation_ms": [
+          20.0,
+          15.0,
+          21.0,
+          18.0,
+          22.0,
+          15.0,
+          23.0,
+          19.0
+        ],
+        "end_deviation_ms": [
+          -25.0,
+          -19.0,
+          -22.0,
+          -18.0,
+          -25.0,
+          -17.0,
+          -21.0,
+          -21.0
+        ],
+        "max_abs_start_deviation_ms": 23.0,
+        "max_abs_end_deviation_ms": 25.0
+      },
+      "checks": {
+        "passed": true,
+        "problems": []
+      },
+      "timing": {
+        "lead_ms": 800,
+        "gap_ms": 650,
+        "tail_ms": 1500,
+        "master_pcm_samples": 1708941,
+        "master_pcm_duration_s": 38.751,
+        "sentences": [
+          {
+            "index": 1,
+            "voice": "en-GB-SoniaNeural",
+            "raw_decoded_ms": 6096.0,
+            "speech_ms": 5074.9,
+            "speech_samples": 223802
+          },
+          {
+            "index": 2,
+            "voice": "en-GB-SoniaNeural",
+            "raw_decoded_ms": 5256.0,
+            "speech_ms": 4244.2,
+            "speech_samples": 187169
+          },
+          {
+            "index": 3,
+            "voice": "en-GB-SoniaNeural",
+            "raw_decoded_ms": 4248.0,
+            "speech_ms": 3253.0,
+            "speech_samples": 143459
+          },
+          {
+            "index": 4,
+            "voice": "en-GB-SoniaNeural",
+            "raw_decoded_ms": 4560.0,
+            "speech_ms": 3575.7,
+            "speech_samples": 157690
+          },
+          {
+            "index": 5,
+            "voice": "en-GB-SoniaNeural",
+            "raw_decoded_ms": 4632.0,
+            "speech_ms": 3626.9,
+            "speech_samples": 159945
+          },
+          {
+            "index": 6,
+            "voice": "en-GB-SoniaNeural",
+            "raw_decoded_ms": 4776.0,
+            "speech_ms": 3812.4,
+            "speech_samples": 168126
+          },
+          {
+            "index": 7,
+            "voice": "en-GB-SoniaNeural",
+            "raw_decoded_ms": 5352.0,
+            "speech_ms": 4373.7,
+            "speech_samples": 192878
+          },
+          {
+            "index": 8,
+            "voice": "en-GB-SoniaNeural",
+            "raw_decoded_ms": 4944.0,
+            "speech_ms": 3940.7,
+            "speech_samples": 173787
+          }
+        ],
+        "srt_entries_ms": [
+          {
+            "index": 1,
+            "start_ms": 800,
+            "end_ms": 5875
+          },
+          {
+            "index": 2,
+            "start_ms": 6525,
+            "end_ms": 10769
+          },
+          {
+            "index": 3,
+            "start_ms": 11419,
+            "end_ms": 14672
+          },
+          {
+            "index": 4,
+            "start_ms": 15322,
+            "end_ms": 18898
+          },
+          {
+            "index": 5,
+            "start_ms": 19548,
+            "end_ms": 23175
+          },
+          {
+            "index": 6,
+            "start_ms": 23825,
+            "end_ms": 27637
+          },
+          {
+            "index": 7,
+            "start_ms": 28287,
+            "end_ms": 32661
+          },
+          {
+            "index": 8,
+            "start_ms": 33311,
+            "end_ms": 37251
+          }
+        ]
+      },
+      "generation_mode": "verified_only_not_rewritten"
+    },
+    "garden": {
+      "key": "garden",
+      "id": "mat_7a4e9c2b1d6f8035a1c4e9b7",
+      "catalog_version": 2,
+      "title": "屋顶社区花园 · Rooftop Community Garden",
+      "audio_file": "garden.mp3",
+      "srt_file": "garden.srt",
+      "voices": [
+        "en-GB-RyanNeural"
+      ],
+      "voice_assignment": [
+        "en-GB-RyanNeural",
+        "en-GB-RyanNeural",
+        "en-GB-RyanNeural",
+        "en-GB-RyanNeural",
+        "en-GB-RyanNeural",
+        "en-GB-RyanNeural",
+        "en-GB-RyanNeural",
+        "en-GB-RyanNeural",
+        "en-GB-RyanNeural",
+        "en-GB-RyanNeural",
+        "en-GB-RyanNeural",
+        "en-GB-RyanNeural",
+        "en-GB-RyanNeural",
+        "en-GB-RyanNeural",
+        "en-GB-RyanNeural"
+      ],
+      "rate": "0%",
+      "edge_tts_rate": "+0%",
+      "pace_audit": {
+        "word_count": 249,
+        "speech_span_ms": 68943,
+        "speech_wpm": 216.7,
+        "min_speech_wpm": 150.0,
+        "max_speech_wpm": 280.0,
+        "required_duration_range_s": [
+          40.0,
+          120.0
+        ],
+        "natural_rate_guard_pct": [
+          -10.0,
+          30.0
+        ],
+        "note": "WPM = word_count / sum(SRT entry spans) * 60; natural 0% rate target, slow synthesis rejected",
+        "rate": "0%",
+        "edge_tts_rate": "+0%",
+        "rate_pct": 0.0
+      },
+      "audio": {
+        "bytes": 1286780,
+        "sha256": "598d3a9ceefa968bf21bab1fecc40735a7b7947573fc6ccc0404d68d896613a5",
+        "header": "ID3",
+        "first_bytes_hex": "49443303",
+        "duration_s": 80.379,
+        "duration_ms": 80379,
+        "bitrate_bps": 128000,
+        "sample_rate": 44100,
+        "channels": 1,
+        "tags": {
+          "title": "屋顶社区花园 · Rooftop Community Garden",
+          "artist": "IELTS-Lite (Microsoft Edge-TTS synthetic voice)",
+          "album": "IELTS-Lite Demo"
+        },
+        "ffmpeg_decoded_duration_s": 80.343,
+        "ffmpeg_decoded_samples": 3543146
+      },
+      "srt": {
+        "bytes": 1925,
+        "sha256": "1127057160322ce8e1329a2b561c1ad0edeab8b7b1fb96811ef06a6a90fecf8e",
+        "entries": 15,
+        "first_start_ms": 800,
+        "last_end_ms": 78843,
+        "gaps_ms": [
+          650,
+          650,
+          650,
+          650,
+          650,
+          650,
+          650,
+          650,
+          650,
+          650,
+          650,
+          650,
+          650,
+          650
+        ],
+        "timestamps": [
+          {
+            "index": 1,
+            "start_ms": 800,
+            "end_ms": 4108,
+            "start_srt": "00:00:00,800",
+            "end_srt": "00:00:04,108"
+          },
+          {
+            "index": 2,
+            "start_ms": 4758,
+            "end_ms": 9975,
+            "start_srt": "00:00:04,758",
+            "end_srt": "00:00:09,975"
+          },
+          {
+            "index": 3,
+            "start_ms": 10625,
+            "end_ms": 16548,
+            "start_srt": "00:00:10,625",
+            "end_srt": "00:00:16,548"
+          },
+          {
+            "index": 4,
+            "start_ms": 17198,
+            "end_ms": 22556,
+            "start_srt": "00:00:17,198",
+            "end_srt": "00:00:22,556"
+          },
+          {
+            "index": 5,
+            "start_ms": 23206,
+            "end_ms": 28091,
+            "start_srt": "00:00:23,206",
+            "end_srt": "00:00:28,091"
+          },
+          {
+            "index": 6,
+            "start_ms": 28741,
+            "end_ms": 32656,
+            "start_srt": "00:00:28,741",
+            "end_srt": "00:00:32,656"
+          },
+          {
+            "index": 7,
+            "start_ms": 33306,
+            "end_ms": 38124,
+            "start_srt": "00:00:33,306",
+            "end_srt": "00:00:38,124"
+          },
+          {
+            "index": 8,
+            "start_ms": 38774,
+            "end_ms": 43322,
+            "start_srt": "00:00:38,774",
+            "end_srt": "00:00:43,322"
+          },
+          {
+            "index": 9,
+            "start_ms": 43972,
+            "end_ms": 48851,
+            "start_srt": "00:00:43,972",
+            "end_srt": "00:00:48,851"
+          },
+          {
+            "index": 10,
+            "start_ms": 49501,
+            "end_ms": 54115,
+            "start_srt": "00:00:49,501",
+            "end_srt": "00:00:54,115"
+          },
+          {
+            "index": 11,
+            "start_ms": 54765,
+            "end_ms": 59811,
+            "start_srt": "00:00:54,765",
+            "end_srt": "00:00:59,811"
+          },
+          {
+            "index": 12,
+            "start_ms": 60461,
+            "end_ms": 64076,
+            "start_srt": "00:01:00,461",
+            "end_srt": "00:01:04,076"
+          },
+          {
+            "index": 13,
+            "start_ms": 64726,
+            "end_ms": 69586,
+            "start_srt": "00:01:04,726",
+            "end_srt": "00:01:09,586"
+          },
+          {
+            "index": 14,
+            "start_ms": 70236,
+            "end_ms": 74244,
+            "start_srt": "00:01:10,236",
+            "end_srt": "00:01:14,244"
+          },
+          {
+            "index": 15,
+            "start_ms": 74894,
+            "end_ms": 78843,
+            "start_srt": "00:01:14,894",
+            "end_srt": "00:01:18,843"
+          }
+        ]
+      },
+      "alignment_audit": {
+        "method": "ffmpeg decode final MP3 -> 44.1k mono PCM; a 10 ms window is active if its peak sample > 300/32768; adjacent active windows separated by < 250 ms are merged. Each SRT entry may own several active regions only because a listed sentence can contain an internal grammatical pause; the first region's onset and the last region's end are compared against the entry timestamps, and no active region may fall outside an entry. Gap samples between entries are also checked for peak amplitude.",
+        "detected_segments_ms": [
+          {
+            "start_ms": 820,
+            "end_ms": 4090
+          },
+          {
+            "start_ms": 4780,
+            "end_ms": 9950
+          },
+          {
+            "start_ms": 10640,
+            "end_ms": 16530
+          },
+          {
+            "start_ms": 17220,
+            "end_ms": 22540
+          },
+          {
+            "start_ms": 23230,
+            "end_ms": 25680
+          },
+          {
+            "start_ms": 25940,
+            "end_ms": 28070
+          },
+          {
+            "start_ms": 28760,
+            "end_ms": 32630
+          },
+          {
+            "start_ms": 33330,
+            "end_ms": 38100
+          },
+          {
+            "start_ms": 38790,
+            "end_ms": 43300
+          },
+          {
+            "start_ms": 43990,
+            "end_ms": 48830
+          },
+          {
+            "start_ms": 49520,
+            "end_ms": 52140
+          },
+          {
+            "start_ms": 52410,
+            "end_ms": 54090
+          },
+          {
+            "start_ms": 54790,
+            "end_ms": 59790
+          },
+          {
+            "start_ms": 60480,
+            "end_ms": 64060
+          },
+          {
+            "start_ms": 64750,
+            "end_ms": 69560
+          },
+          {
+            "start_ms": 70260,
+            "end_ms": 74220
+          },
+          {
+            "start_ms": 74920,
+            "end_ms": 78820
+          }
+        ],
+        "active_regions_per_entry": [
+          1,
+          1,
+          1,
+          1,
+          2,
+          1,
+          1,
+          1,
+          1,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "gap_peak_abs_samples": [
+          1,
+          4,
+          2,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          3,
+          3,
+          4,
+          2,
+          1
+        ],
+        "gap_peak_limit": 150,
+        "start_deviation_ms": [
+          20.0,
+          22.0,
+          15.0,
+          22.0,
+          24.0,
+          19.0,
+          24.0,
+          16.0,
+          18.0,
+          19.0,
+          25.0,
+          19.0,
+          24.0,
+          24.0,
+          26.0
+        ],
+        "end_deviation_ms": [
+          -18.0,
+          -25.0,
+          -18.0,
+          -16.0,
+          -21.0,
+          -26.0,
+          -24.0,
+          -22.0,
+          -21.0,
+          -25.0,
+          -21.0,
+          -16.0,
+          -26.0,
+          -24.0,
+          -23.0
+        ],
+        "max_abs_start_deviation_ms": 26.0,
+        "max_abs_end_deviation_ms": 26.0
+      },
+      "checks": {
+        "passed": true,
+        "problems": []
+      },
+      "timing": {
+        "lead_ms": 800,
+        "gap_ms": 650,
+        "tail_ms": 1500,
+        "master_pcm_samples": 3543146,
+        "master_pcm_duration_s": 80.343,
+        "sentences": [
+          {
+            "index": 1,
+            "voice": "en-GB-RyanNeural",
+            "raw_decoded_ms": 4344.0,
+            "speech_ms": 3308.2,
+            "speech_samples": 145892
+          },
+          {
+            "index": 2,
+            "voice": "en-GB-RyanNeural",
+            "raw_decoded_ms": 6216.0,
+            "speech_ms": 5216.3,
+            "speech_samples": 230040
+          },
+          {
+            "index": 3,
+            "voice": "en-GB-RyanNeural",
+            "raw_decoded_ms": 6936.0,
+            "speech_ms": 5923.9,
+            "speech_samples": 261243
+          },
+          {
+            "index": 4,
+            "voice": "en-GB-RyanNeural",
+            "raw_decoded_ms": 6384.0,
+            "speech_ms": 5357.2,
+            "speech_samples": 236254
+          },
+          {
+            "index": 5,
+            "voice": "en-GB-RyanNeural",
+            "raw_decoded_ms": 5952.0,
+            "speech_ms": 4885.5,
+            "speech_samples": 215449
+          },
+          {
+            "index": 6,
+            "voice": "en-GB-RyanNeural",
+            "raw_decoded_ms": 4920.0,
+            "speech_ms": 3914.6,
+            "speech_samples": 172632
+          },
+          {
+            "index": 7,
+            "voice": "en-GB-RyanNeural",
+            "raw_decoded_ms": 5904.0,
+            "speech_ms": 4818.4,
+            "speech_samples": 212493
+          },
+          {
+            "index": 8,
+            "voice": "en-GB-RyanNeural",
+            "raw_decoded_ms": 5640.0,
+            "speech_ms": 4547.9,
+            "speech_samples": 200561
+          },
+          {
+            "index": 9,
+            "voice": "en-GB-RyanNeural",
+            "raw_decoded_ms": 5928.0,
+            "speech_ms": 4879.1,
+            "speech_samples": 215168
+          },
+          {
+            "index": 10,
+            "voice": "en-GB-RyanNeural",
+            "raw_decoded_ms": 5616.0,
+            "speech_ms": 4614.2,
+            "speech_samples": 203488
+          },
+          {
+            "index": 11,
+            "voice": "en-GB-RyanNeural",
+            "raw_decoded_ms": 6096.0,
+            "speech_ms": 5046.1,
+            "speech_samples": 222535
+          },
+          {
+            "index": 12,
+            "voice": "en-GB-RyanNeural",
+            "raw_decoded_ms": 4632.0,
+            "speech_ms": 3614.9,
+            "speech_samples": 159416
+          },
+          {
+            "index": 13,
+            "voice": "en-GB-RyanNeural",
+            "raw_decoded_ms": 5904.0,
+            "speech_ms": 4859.6,
+            "speech_samples": 214307
+          },
+          {
+            "index": 14,
+            "voice": "en-GB-RyanNeural",
+            "raw_decoded_ms": 5016.0,
+            "speech_ms": 4007.8,
+            "speech_samples": 176745
+          },
+          {
+            "index": 15,
+            "voice": "en-GB-RyanNeural",
+            "raw_decoded_ms": 4968.0,
+            "speech_ms": 3949.7,
+            "speech_samples": 174183
+          }
+        ],
+        "srt_entries_ms": [
+          {
+            "index": 1,
+            "start_ms": 800,
+            "end_ms": 4108
+          },
+          {
+            "index": 2,
+            "start_ms": 4758,
+            "end_ms": 9975
+          },
+          {
+            "index": 3,
+            "start_ms": 10625,
+            "end_ms": 16548
+          },
+          {
+            "index": 4,
+            "start_ms": 17198,
+            "end_ms": 22556
+          },
+          {
+            "index": 5,
+            "start_ms": 23206,
+            "end_ms": 28091
+          },
+          {
+            "index": 6,
+            "start_ms": 28741,
+            "end_ms": 32656
+          },
+          {
+            "index": 7,
+            "start_ms": 33306,
+            "end_ms": 38124
+          },
+          {
+            "index": 8,
+            "start_ms": 38774,
+            "end_ms": 43322
+          },
+          {
+            "index": 9,
+            "start_ms": 43972,
+            "end_ms": 48851
+          },
+          {
+            "index": 10,
+            "start_ms": 49501,
+            "end_ms": 54115
+          },
+          {
+            "index": 11,
+            "start_ms": 54765,
+            "end_ms": 59811
+          },
+          {
+            "index": 12,
+            "start_ms": 60461,
+            "end_ms": 64076
+          },
+          {
+            "index": 13,
+            "start_ms": 64726,
+            "end_ms": 69586
+          },
+          {
+            "index": 14,
+            "start_ms": 70236,
+            "end_ms": 74244
+          },
+          {
+            "index": 15,
+            "start_ms": 74894,
+            "end_ms": 78843
+          }
+        ]
+      },
+      "generation_mode": "synthesized_and_encoded"
+    }
+  },
+  "manifest": [
+    {
+      "id": "mat_4356474dbdaf637ab358f4d6",
+      "catalogVersion": 1,
+      "title": "租房咨询 · Renting a Flat",
+      "audioFile": "renting.mp3",
+      "srtFile": "renting.srt"
+    },
+    {
+      "id": "mat_ffe7830d12b2921f6ff3f5fe",
+      "catalogVersion": 1,
+      "title": "校园图书馆 · Campus Library",
+      "audioFile": "campus.mp3",
+      "srtFile": "campus.srt"
+    },
+    {
+      "id": "mat_7a4e9c2b1d6f8035a1c4e9b7",
+      "catalogVersion": 2,
+      "title": "屋顶社区花园 · Rooftop Community Garden",
+      "audioFile": "garden.mp3",
+      "srtFile": "garden.srt"
+    }
+  ]
+}

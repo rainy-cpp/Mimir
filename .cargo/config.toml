@@ -1,0 +1,2 @@
+[env]
+SHERPA_ONNX_LIB_DIR = { value = "src-tauri/resources/native/win-x64", relative = true }

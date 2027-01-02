@@ -1,0 +1,31 @@
+1
+00:00:00,800 --> 00:00:05,875
+Welcome to the university library, one of the busiest study spaces on campus.
+
+2
+00:00:06,525 --> 00:00:10,769
+The main reading room is open until midnight during the examination period.
+
+3
+00:00:11,419 --> 00:00:14,672
+You can borrow up to twelve books at a time for three weeks.
+
+4
+00:00:15,322 --> 00:00:18,898
+Please remember to renew your loans online if you need them for longer.
+
+5
+00:00:19,548 --> 00:00:23,175
+Group study rooms must be booked at least one day in advance.
+
+6
+00:00:23,825 --> 00:00:27,637
+Printing and photocopying facilities are available on the ground floor.
+
+7
+00:00:28,287 --> 00:00:32,661
+Unfortunately, food and drink are not allowed in the quiet study areas.
+
+8
+00:00:33,311 --> 00:00:37,251
+If you need any help with your research, just ask a member of staff.

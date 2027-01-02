@@ -1,0 +1,16 @@
+node_modules/
+dist/
+src-tauri/
+docs/screenshots/
+docs/legal/
+docs/01_ARCHITECTURE.md
+docs/02_DATA_CONTRACTS.md
+docs/03_DEV_ROADMAP_AND_TASKS.md
+docs/04_TESTING_AND_AI_GUIDE.md
+docs/05_TTS_PLUGIN_DESIGN.md
+docs/06_IMPLEMENTATION_CONTRACTS.md
+docs/07_UX_DESIGN_GUIDELINES.md
+scripts/data/
+package-lock.json
+src-tauri/Cargo.lock
+*.ps1

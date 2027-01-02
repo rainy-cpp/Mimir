@@ -1,0 +1,77 @@
+{
+  "editor.formatOnSave": true,
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "editor.tabSize": 2,
+  "editor.rulers": [100],
+  "files.eol": "\n",
+  "files.insertFinalNewline": true,
+  "files.trimTrailingWhitespace": true,
+  "files.exclude": {
+    "**/node_modules": true,
+    "**/dist": true,
+    "src-tauri/target": true,
+    "src-tauri/gen": true
+  },
+  "search.exclude": {
+    "**/node_modules": true,
+    "**/dist": true,
+    "src-tauri/target": true,
+    "src-tauri/resources/ecdict_lite.db": true,
+    "package-lock.json": true,
+    "src-tauri/Cargo.lock": false
+  },
+  "files.associations": {
+    "*.sql": "sql"
+  },
+  "emmet.includeLanguages": {
+    "vue-html": "html",
+    "vue": "html"
+  },
+  "tailwindCSS.includeLanguages": {
+    "vue": "html"
+  },
+  "tailwindCSS.experimental.classRegex": [
+    ["(?:class|className)\\s*[:=]\\s*[\"'`]([^\"'`]*)", "([A-Za-z0-9_\\-/:\\[\\]\\.]+)"]
+  ],
+  "vue.server.hybridMode": true,
+  "typescript.tsdk": "node_modules/typescript/lib",
+  "typescript.enablePromptUseWorkspaceTsdk": true,
+  "eslint.useFlatConfig": true,
+  "eslint.validate": ["javascript", "typescript", "vue"],
+  "terminal.integrated.profiles.windows": {
+    "IELTS-Lite PowerShell": {
+      "source": "PowerShell",
+      "args": [
+        "-NoExit",
+        "-ExecutionPolicy",
+        "Bypass",
+        "-File",
+        "${workspaceFolder}\\scripts\\dev-env.ps1"
+      ]
+    }
+  },
+  "terminal.integrated.defaultProfile.windows": "IELTS-Lite PowerShell",
+  "[vue]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[typescript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[json]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[rust]": {
+    "editor.defaultFormatter": "rust-lang.rust-analyzer",
+    "editor.formatOnSave": true
+  },
+  "rust-analyzer.checkOnSave": true,
+  "rust-analyzer.check.command": "check",
+  "rust-analyzer.cargo.targetDir": "D:/Tools/ielts-toolchain/target-nospace",
+  "rust-analyzer.cargo.extraEnv": {
+    "CARGO_HOME": "D:\\Tools\\ielts-toolchain\\cargo",
+    "RUSTUP_HOME": "D:\\Tools\\ielts-toolchain\\rustup",
+    "LIBRARY_PATH": "D:\\Tools\\ielts-toolchain\\rustup\\toolchains\\stable-x86_64-pc-windows-gnu\\lib\\rustlib\\x86_64-pc-windows-gnu\\lib\\self-contained",
+    "PATH": "D:\\Tools\\ielts-toolchain\\w64devkit\\w64devkit\\bin;D:\\Tools\\ielts-toolchain\\cargo\\bin;${env:PATH}"
+  },
+  "rust-analyzer.linkedProjects": ["src-tauri/Cargo.toml"]
+}

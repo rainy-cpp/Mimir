@@ -1,0 +1,158 @@
+[
+  {
+    "id": "wmat_im_education_01",
+    "mode": "imitation",
+    "topic": "education",
+    "difficulty": 2,
+    "exampleEn": "Not only does autonomous learning cultivate critical thinking, but it also prepares students for the challenges of lifelong learning.",
+    "patternHint": "Not only does + 主语 + 动词原形..., but it also + 动词...",
+    "promptCn": "自主学习不仅培养批判性思维，而且能让学生为终身学习的挑战做好准备。",
+    "keyVocab": ["autonomous learning", "critical thinking", "lifelong learning"],
+    "referenceEn": "Independent study not only sharpens students' critical thinking but also equips them to meet the demands of learning throughout their lives."
+  },
+  {
+    "id": "wmat_im_technology_01",
+    "mode": "imitation",
+    "topic": "technology",
+    "difficulty": 3,
+    "exampleEn": "What matters most is not how rapidly technology develops, but whether its benefits can reach ordinary people.",
+    "patternHint": "What matters most is not..., but whether...",
+    "promptCn": "真正重要的不是科技发展得有多快，而是它的益处能否惠及普通民众。",
+    "keyVocab": ["technological development", "benefit", "ordinary people"],
+    "referenceEn": "The key question is not the speed of technological progress, but whether ordinary citizens can share in its advantages."
+  },
+  {
+    "id": "wmat_im_environment_01",
+    "mode": "imitation",
+    "topic": "environment",
+    "difficulty": 3,
+    "exampleEn": "Only by striking a balance between economic growth and environmental protection can we secure a sustainable future.",
+    "patternHint": "Only by + doing..., can we...",
+    "promptCn": "只有在经济增长与环境保护之间取得平衡，我们才能确保一个可持续的未来。",
+    "keyVocab": ["strike a balance", "economic growth", "sustainable"],
+    "referenceEn": "We can secure a sustainable future only if we reconcile economic growth with environmental protection."
+  },
+  {
+    "id": "wmat_im_health_01",
+    "mode": "imitation",
+    "topic": "health",
+    "difficulty": 2,
+    "exampleEn": "The more time young people spend staring at screens, the more likely they are to suffer from obesity and poor eyesight.",
+    "patternHint": "The more..., the more likely...",
+    "promptCn": "年轻人盯着屏幕的时间越长，他们越有可能遭受肥胖和视力下降的困扰。",
+    "keyVocab": ["stare at screens", "obesity", "eyesight"],
+    "referenceEn": "As young people spend more hours in front of screens, their risk of obesity and poor eyesight increases."
+  },
+  {
+    "id": "wmat_td_education_01",
+    "mode": "topic_drill",
+    "topic": "education",
+    "difficulty": 1,
+    "promptCn": "许多家长认为，学校应当投入更多时间培养学生的创造力。",
+    "keyVocab": ["devote", "nurture", "creativity"],
+    "referenceEn": "Many parents believe that schools should devote more time to nurturing students' creativity."
+  },
+  {
+    "id": "wmat_td_education_02",
+    "mode": "topic_drill",
+    "topic": "education",
+    "difficulty": 2,
+    "patternHint": "Compared with..., ... is far more effective in...",
+    "promptCn": "与死记硬背相比，项目式合作学习更能帮助学生掌握解决实际问题的能力。",
+    "keyVocab": ["rote memorisation", "collaborative learning", "problem-solving"],
+    "referenceEn": "Compared with rote memorisation, project-based collaborative learning is far more effective in helping students master problem-solving skills."
+  },
+  {
+    "id": "wmat_td_education_03",
+    "mode": "topic_drill",
+    "topic": "education",
+    "difficulty": 3,
+    "promptCn": "高等教育费用不断上涨，使许多来自低收入家庭的学生对攻读学位望而却步。",
+    "keyVocab": ["deter", "low-income families", "pursue a degree"],
+    "referenceEn": "The rising cost of higher education has deterred many students from low-income families from pursuing a degree."
+  },
+  {
+    "id": "wmat_td_technology_01",
+    "mode": "topic_drill",
+    "topic": "technology",
+    "difficulty": 1,
+    "promptCn": "越来越多的人通过手机应用学习新技能，而不再参加线下课程。",
+    "keyVocab": ["acquire", "mobile app", "offline course"],
+    "referenceEn": "An increasing number of people are acquiring new skills through mobile apps instead of attending offline courses."
+  },
+  {
+    "id": "wmat_td_technology_02",
+    "mode": "topic_drill",
+    "topic": "technology",
+    "difficulty": 3,
+    "patternHint": "While..., it may also...",
+    "promptCn": "虽然人工智能提高了工作效率，但它也可能导致部分传统岗位消失。",
+    "keyVocab": ["artificial intelligence", "productivity", "traditional jobs"],
+    "referenceEn": "While artificial intelligence boosts productivity, it may also lead to the disappearance of some traditional jobs."
+  },
+  {
+    "id": "wmat_td_environment_01",
+    "mode": "topic_drill",
+    "topic": "environment",
+    "difficulty": 1,
+    "promptCn": "我们应当鼓励市民更多地使用公共交通，以减少空气污染。",
+    "keyVocab": ["encourage", "public transport", "air pollution"],
+    "referenceEn": "Citizens should be encouraged to use public transport more often so as to reduce air pollution."
+  },
+  {
+    "id": "wmat_td_environment_02",
+    "mode": "topic_drill",
+    "topic": "environment",
+    "difficulty": 3,
+    "patternHint": "Unless..., ... will...",
+    "promptCn": "如果政府不采取更严格的措施限制一次性塑料，海洋生态将面临更大的威胁。",
+    "keyVocab": ["stricter measures", "single-use plastics", "marine ecosystem"],
+    "referenceEn": "Unless the government takes stricter measures to restrict single-use plastics, marine ecosystems will face an even greater threat."
+  },
+  {
+    "id": "wmat_td_health_01",
+    "mode": "topic_drill",
+    "topic": "health",
+    "difficulty": 1,
+    "promptCn": "充足的睡眠对青少年的身体发育和情绪稳定都至关重要。",
+    "keyVocab": ["sufficient", "vital", "emotional stability"],
+    "referenceEn": "Sufficient sleep is vital to both the physical development and emotional stability of teenagers."
+  },
+  {
+    "id": "wmat_td_health_02",
+    "mode": "topic_drill",
+    "topic": "health",
+    "difficulty": 2,
+    "patternHint": "Rather than..., ... should...",
+    "promptCn": "与其等生病后再治疗，不如通过均衡饮食和规律运动来预防疾病。",
+    "keyVocab": ["prevent", "balanced diet", "regular exercise"],
+    "referenceEn": "Rather than waiting to treat illnesses after they occur, people should prevent them through a balanced diet and regular exercise."
+  },
+  {
+    "id": "wmat_td_society_01",
+    "mode": "topic_drill",
+    "topic": "society",
+    "difficulty": 2,
+    "promptCn": "社区志愿活动为有需要的人提供了帮助，同时也增进了邻里之间的信任。",
+    "keyVocab": ["volunteering", "those in need", "strengthen"],
+    "referenceEn": "Community volunteering provides support for those in need while strengthening trust among neighbours."
+  },
+  {
+    "id": "wmat_td_society_02",
+    "mode": "topic_drill",
+    "topic": "society",
+    "difficulty": 3,
+    "promptCn": "随着城市化进程加快，如何在发展中保留社区归属感已成为许多城市面临的难题。",
+    "keyVocab": ["urbanisation", "sense of belonging", "preserve"],
+    "referenceEn": "As urbanisation accelerates, how to preserve a sense of community belonging amid development has become a challenge for many cities."
+  },
+  {
+    "id": "wmat_td_work_01",
+    "mode": "topic_drill",
+    "topic": "work",
+    "difficulty": 2,
+    "promptCn": "远程办公让员工能够更灵活地安排时间，但也可能削弱团队内部的沟通。",
+    "keyVocab": ["remote work", "flexibility", "weaken"],
+    "referenceEn": "Remote work gives employees greater flexibility in managing their time, but it may also weaken communication within teams."
+  }
+]

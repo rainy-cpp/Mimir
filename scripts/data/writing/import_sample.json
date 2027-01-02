@@ -1,0 +1,21 @@
+[
+  {
+    "id": "wmat_import_json_01",
+    "mode": "topic_drill",
+    "topic": "education",
+    "difficulty": 2,
+    "patternHint": "A rather than B",
+    "promptCn": "学校应当鼓励学生参加社会实践，而不是把所有时间都花在考试复习上。",
+    "keyVocab": ["social practice", "exam preparation", "encourage"],
+    "referenceEn": "Schools should encourage students to take part in social practice rather than spend all their time preparing for examinations."
+  },
+  {
+    "id": "wmat_import_json_02",
+    "mode": "topic_drill",
+    "topic": "technology",
+    "difficulty": 3,
+    "promptCn": "社交媒体在拉近人与人距离的同时，也可能加剧青少年的焦虑。",
+    "keyVocab": ["social media", "intensify", "anxiety"],
+    "referenceEn": "While social media brings people closer together, it may also intensify anxiety among teenagers."
+  }
+]

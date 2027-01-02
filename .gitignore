@@ -1,0 +1,49 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+src-tauri/target/
+src-tauri/gen/
+*.exe
+*.msi
+*.onnx
+*.apk
+*.aab
+*.dmg
+*.AppImage
+*.deb
+*.rpm
+
+# Logs / local runtime data
+*.log
+.DS_Store
+Thumbs.db
+.idea/
+*.local
+*.tmp
+
+# Release runtime DLLs are copies of src-tauri/resources/native/win-x64
+release/*.dll
+
+# Environment / credentials
+.env
+.env.*
+!.env.example
+sync-secrets*
+.vscode/*.local.json
+
+# Test / coverage outputs
+coverage/
+test-results/
+playwright-report/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Tooling caches
+.eslintcache
+.cache/
+
+# AI-agent build cache (separate CARGO_TARGET_DIR used by coding agents)
+target-agent/
